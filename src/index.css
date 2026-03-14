@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+body,
+html,
+#root {
+  @apply h-full bg-(--purple100);
+}
+
+@theme {
+  --font-display: "Work Sans", sans-serif;
+  --purple950: #301534;
+  --purple600: #8b6990;
+  --purple100: #f8eeff;
+  --violet600: #ad28eb;
+}
